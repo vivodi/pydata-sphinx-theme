@@ -30,3 +30,7 @@ updates:
     labels:
       - "tag: dependencies"
       - "tag: javascript"
+  - package-ecosystem: pre-commit
+    directory: "/"
+    schedule:
+      interval: "quarterly"

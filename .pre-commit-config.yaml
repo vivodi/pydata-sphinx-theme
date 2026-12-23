@@ -21,7 +21,7 @@ repos:
         args: [--py311-plus]
 
   - repo: "https://github.com/Riverside-Healthcare/djLint"
-    rev: v1.54.5
+    rev: v1.54.9
     hooks:
       - id: djlint-jinja
         types_or: ["html"]
